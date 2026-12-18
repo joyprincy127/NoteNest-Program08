@@ -1,0 +1,47 @@
+[
+  {
+    "id": "4b7905d9-2686-4006-a1da-373bdbe822ba",
+    "title": "Welcome to NoteNest",
+    "content": "# Smart, Synced Notes\n\nWrite in **Markdown**, organize with **tags**, and pin your most important ideas.\n\n- Real-time sync across tabs via Socket.IO\n- Safe Markdown preview (XSS protected)\n- One-click **PDF** & **Markdown** export",
+    "tags": [
+      "welcome",
+      "guide"
+    ],
+    "colour": "#DBEAFE",
+    "pinned": true,
+    "createdAt": "2026-12-18T19:12:55.322Z"
+  },
+  {
+    "id": "84844a56-cf64-4de4-94d1-30b1a18fb93c",
+    "title": "Groceries",
+    "content": "# Groceries\n- Milk\n- Bread\n- Eggs\n- Fresh Berries\n- Coffee Beans",
+    "tags": [
+      "personal",
+      "shopping"
+    ],
+    "colour": "#FEF3C7",
+    "pinned": false,
+    "createdAt": "2026-12-18T19:11:55.322Z"
+  },
+  {
+    "id": "59b06058-6132-452e-934a-2deddcd87072",
+    "title": "Sprint Planning Checklist",
+    "content": "## Q4 Release Goals\n1. Finalize REST API validation\n2. Verify multi-tab Socket.IO sync\n3. Run security check on Markdown renderer\n\n> Ship clean, tested code.",
+    "tags": [
+      "work",
+      "dev"
+    ],
+    "colour": "#D1FAE5",
+    "pinned": false,
+    "createdAt": "2026-12-18T19:10:55.322Z"
+  },
+  {
+    "id": "85413b87-3fd4-4cda-b63d-4b1ec1096658",
+    "title": "college stuffs",
+    "content": "- ai lab assignmnet\n- lab ia\n- dcn assignment\n",
+    "tags": [],
+    "colour": "#FEF3C7",
+    "pinned": false,
+    "createdAt": "2026-12-18T19:47:17.712Z"
+  }
+]
